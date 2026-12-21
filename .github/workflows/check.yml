@@ -1,6 +1,7 @@
 name: check
 on:
   push:
+    branches: [main]
   pull_request:
 
 # a new push to a PR stops the run for the commit before it; other events never share a group (flisk-sh/gel ADR 0015)
