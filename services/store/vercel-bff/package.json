@@ -1,6 +1,12 @@
 {
   "name": "@vercel-store/vercel-bff",
   "version": "0.0.1",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flisk-sh/vercel-store.git",
+    "directory": "services/store/vercel-bff"
+  },
   "type": "module",
   "scripts": {
     "dev": "bun --watch src/index.ts",
