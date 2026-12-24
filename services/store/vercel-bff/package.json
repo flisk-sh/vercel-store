@@ -16,11 +16,11 @@
     "check": "tsc --noEmit"
   },
   "dependencies": {
-    "hono": "^4.0.0",
+    "hono": "^4.13.27",
     "zod": "^4.1.0"
   },
   "devDependencies": {
-    "@types/bun": "^1.4.2",
+    "@types/bun": "^1.5.0",
     "@types/node": "^20.0.0",
     "typescript": "^5.9.0"
   }
