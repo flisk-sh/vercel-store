@@ -16,7 +16,7 @@
     "check": "tsc --noEmit"
   },
   "dependencies": {
-    "hono": "^4.13.27",
+    "hono": "^4.13.28",
     "zod": "^4.1.0"
   },
   "devDependencies": {
